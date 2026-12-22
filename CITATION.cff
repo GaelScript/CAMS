@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying technical note."
+type: software
+title: "CAMS: Computer Automated Measurement System"
+authors:
+  - family-names: Mota
+    given-names: Gael
+  - family-names: Mock
+    given-names: Clara
+    orcid: "https://orcid.org/0000-0001-8055-2371"
+  - family-names: Cluff
+    given-names: Stephen
+date-released: 2025-09-18
+url: "https://arl.devcom.army.mil/arlreport/arl-tn-1277/"
+abstract: >-
+  A computer-vision command-line tool for high-throughput automated
+  characterization of additive-manufacturing samples from images and video.
+preferred-citation:
+  type: report
+  title: "Computer Automated Measurement System (CAMS)"
+  authors:
+    - family-names: Mota
+      given-names: Gael
+    - family-names: Mock
+      given-names: Clara
+    - family-names: Cluff
+      given-names: Stephen
+  institution:
+    name: DEVCOM Army Research Laboratory
+  year: 2025
+  month: 9
+  identifiers:
+    - type: other
+      value: ARL-TN-1277
+      description: DEVCOM Army Research Laboratory report number
+  url: "https://arl.devcom.army.mil/arlreport/arl-tn-1277/"
+
