@@ -26,7 +26,7 @@ CAMS processes each selected image or video frame through the following pipeline
 Clone the repository and enter its directory:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/CAMS.git
+git clone https://github.com/GaelScript/CAMS.git
 cd CAMS
 ```
 
